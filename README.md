@@ -1,3 +1,4 @@
+<img width="2720" height="1504" alt="laboratorio_soc_e_catena_attacco" src="https://github.com/user-attachments/assets/293329ce-2228-418b-b5dd-0b1c40c0d1ba" />
 # Detection-engineering-in-un-laboratorio-SOC
 Detection engineering in un laboratorio SOC: analisi di un attacco simulato, sviluppo di regole SIEM e procedure di remediation
 Detection engineering in un laboratorio SOC: analisi di un attacco simulato, sviluppo di regole SIEM e procedure di remediation", è stata un'esperienza molto formativa. Ho costruito un piccolo SOC con due macchine virtuali: un endpoint Windows con Sysmon e agent Wazuh, e un endpoint Ubuntu con Wazuh manager, dashboard e server HTTP per la simulazione dell'attacco. Poi ho simulato un incidente basato su tecniche reali, dall'email di phishing fino al download dell'eseguibile, e l'ho analizzato in ogni fase.
